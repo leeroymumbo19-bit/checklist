@@ -1,0 +1,45 @@
+body{
+  font-family: 'Times New Roman', Times, serif
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+h1{
+  color: purple;
+  font-size: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  padding-left: 15%;
+}
+
+form{
+  margin-bottom: 20px;
+}
+
+input{
+  padding: 10px;
+  margin: 5px;
+}
+
+button{
+  padding: 10px 15px;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: grey;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: green;
+  scale: 1.1;
+
+}
+
+table{
+  width: 100%;
+  background-color: white;
+}
+
+th{
+  background-color: lightgray;
+}

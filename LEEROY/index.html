@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Point System</title>
+</head>
+<!-- CONNECT CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Sales Point System</h1>
+
+  <!-- PRODUCT FORM -->
+  <form id="productForm">
+
+    <input type="text" id="productName" placeholder="Product Name">
+
+    <input type="number" id="productPrice" placeholder="Price">
+
+    <input type="number" id="productQuantity" placeholder="Quantity">
+
+    <button type="submit">
+      Add Product
+    </button>
+
+  </form>
+
+  <hr>
+
+  <!-- PRODUCTS TABLE -->
+  <table border="1">
+
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Price</th>
+        <th>Quantity</th>
+      </tr>
+    </thead>
+
+    <tbody id="productList">
+
+    </tbody>
+
+  </table>
+
+  <!-- CONNECT JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+<body>
